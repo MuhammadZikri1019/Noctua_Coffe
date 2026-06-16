@@ -6,7 +6,7 @@ Aplikasi ini mencakup halaman utama interaktif untuk pelanggan (menjelajah menu,
 
 ---
 
-## 🌟 Alasan Mengembangkan Web Ini
+##  Alasan Mengembangkan Web Ini
 
 Aplikasi web Noctua Coffee dikembangkan atas dasar beberapa alasan utama:
 1. **Digitalisasi Pemesanan di Kafe**: Mempermudah proses pemesanan bagi pelanggan secara langsung dari meja mereka melalui perangkat *mobile* masing-masing (*dine-in* maupun *takeaway*) tanpa harus mengantre lama di kasir.
@@ -16,7 +16,7 @@ Aplikasi web Noctua Coffee dikembangkan atas dasar beberapa alasan utama:
 
 ---
 
-## 🚀 Fitur Utama
+##  Fitur Utama
 
 Aplikasi ini dibagi menjadi dua bagian utama: **Halaman Pelanggan (Customer Interface)** dan **Panel Admin (Admin Dashboard)**.
 
@@ -47,7 +47,7 @@ Aplikasi ini dibagi menjadi dua bagian utama: **Halaman Pelanggan (Customer Inte
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
 *   **Runtime Environment**: Node.js
 *   **Web Framework**: Express.js
@@ -58,7 +58,7 @@ Aplikasi ini dibagi menjadi dua bagian utama: **Halaman Pelanggan (Customer Inte
 
 ---
 
-## 👨‍💻 Pembagian Tugas & Tim Pengembang
+##  Pembagian Tugas & Tim Pengembang
 
 Proyek ini dibagi secara terstruktur untuk 4 anggota tim demi menjamin integrasi frontend, backend, database, dan aspek pendukung berjalan maksimal:
 
@@ -94,7 +94,7 @@ Proyek ini dibagi secara terstruktur untuk 4 anggota tim demi menjamin integrasi
 
 ---
 
-## 📦 Petunjuk Penggunaan (Cara Menjalankan)
+##  Petunjuk Penggunaan (Cara Menjalankan)
 
 ### Prasyarat
 Pastikan Anda sudah menginstal **Node.js** di komputer Anda.
